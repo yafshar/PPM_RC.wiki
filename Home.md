@@ -1,6 +1,6 @@
 Welcome to the PPM_RC wiki!
 
-# guide-lines in PPM_RC coding
+# Developers guide-lines in PPM_RC coding
 -------------------------------------
 ## style:
  * all FORTRAN keywords and statements are in capital letters

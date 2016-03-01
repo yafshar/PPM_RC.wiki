@@ -4,11 +4,11 @@ Welcome to the PPM_RC wiki!
 -------------------------------------
 ## style:
  * all FORTRAN keywords and statements are in capital letters
- * functions and subroutines from PPM library called with ppm_ initiative like:
+ * functions and subroutines from PPM library called with ppm_ initiative, like:
 
       `CALL ppm_util_time(t0)`
 
-* functions and subroutines from PPM_RC library called with ppm_rc initiative like:
+* functions and subroutines from PPM_RC library called with ppm_rc initiative, like:
 
       `CALL ppm_rc_defaults(info)`
 
